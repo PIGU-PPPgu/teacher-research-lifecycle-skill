@@ -1,4 +1,4 @@
-# teacher-research-lifecycle
+# teacher-research
 
 面向中小学教师科研场景的 OpenClaw / EduClaw Skill。
 
